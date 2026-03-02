@@ -1,0 +1,14 @@
+[2025-04-19 21:54:36.167314] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.7263455818225393}
+[2025-04-21 10:23:00.339759] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.236551783969806}
+[2025-04-21 10:44:31.738953] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.338013319405083}
+[2025-04-21 11:21:30.434025] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.7771206281205343}
+[2025-04-21 11:35:27.262779] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 4.000458271132862}
+[2025-04-21 11:55:49.805738] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 2.347235121626695}
+[2025-04-21 12:17:31.980477] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.8480510369123295}
+[2025-04-21 16:43:28.059135] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.6423462929678276}
+[2025-04-22 09:17:15.172139] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.449789739886905}
+[2025-04-22 09:57:05.616498] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 3.1705387473666167}
+[2025-04-22 10:15:20.814657] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 4.7750397947934315}
+[2025-04-22 10:19:11.753192] Source: sample1.mp4 | Stats: {'total_frames': 436, 'total_detections': 942, 'avg_fps': 6.34321041380133}
+2025-04-22 10:53:00.089716 | Source: sample.mp4 | Frames: 1025 | Detections: 911 | FPS: 5.94
+2025-04-22 11:10:22.521825 | Source: webcam | Frames: 200 | Detections: 197 | FPS: 2.38

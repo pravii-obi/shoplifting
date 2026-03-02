@@ -1,0 +1,15 @@
+*.log
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+shoplifting_dataset/
+shoplifting_dataset1/
+yoloenv/
+.vscode/
+.DS_store
+Thumbs.db
+*.pt
+
